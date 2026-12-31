@@ -1,0 +1,17 @@
+.saito-try-on-help { max-width:640px; }
+.saito-try-on-row { display:flex; align-items:center; gap:10px; }
+#saito_try_on_shades .saito-try-on-row { padding:4px 12px; }
+.saito-try-on-row input[type="color"] { flex:none; width:44px !important; height:34px; padding:2px; cursor:pointer; }
+.woocommerce_options_panel .saito-try-on-row input[type="text"] { float:none; width:260px; }
+#variable_product_options .saito-try-on-variation .saito-try-on-row { display:flex; }
+#variable_product_options .saito-try-on-variation input[type="text"] { flex:0 1 320px; width:auto; }
+#variable_product_options .saito-try-on-variation input[type="color"] { flex:none; width:52px !important; height:40px; min-height:0; padding:3px; }
+#woocommerce-product-data ul.wc-tabs li.saito_try_on_options a::before { content:"\f306"; font-family: dashicons, sans-serif; }
+
+/* Saito > Try-On */
+.saito-try-on-head { display:flex; gap:12px; align-items:center; margin:18px 0 8px; }
+.saito-try-on-head img { border-radius:8px; }
+.saito-try-on-head h1 { padding:0; margin:0; }
+.saito-try-on-card { max-width:820px; margin-top:16px; padding:8px 24px 16px; background:#fff; border:1px solid #dcdcde; border-radius:8px; }
+.saito-try-on-card ol { margin-left:20px; font-size:14px; }
+.saito-try-on-card input[type="color"] { width:64px; height:36px; padding:3px; }

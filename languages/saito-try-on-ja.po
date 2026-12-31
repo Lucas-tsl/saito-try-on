@@ -1,0 +1,679 @@
+# Copyright (C) 2026 Troteseil Lucas
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Saito Try-On 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/saito-try-on\n"
+"Last-Translator: Saito\n"
+"Language-Team: Saito\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-31T10:44:31+00:00\n"
+"PO-Revision-Date: 2026-12-31 10:40+0000\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: saito-try-on\n"
+
+#. Plugin Name of the plugin
+#: saito-try-on.php
+msgid "Saito Try-On"
+msgstr "Saito Try-On"
+
+#. Description of the plugin
+#: saito-try-on.php
+msgid "Let shoppers try makeup shades on their own face, live with the camera or on a photo, then add them to the WooCommerce cart. Images never leave their device."
+msgstr "カメラのライブ映像や写真で、お客様が自分の顔にメイクの色を試し、そのまま WooCommerce のカートに追加できます。画像が端末の外に送られることはありません。"
+
+#: includes/class-saito-try-on-admin.php:69
+msgid "Shade color"
+msgstr "色番の色"
+
+#: includes/class-saito-try-on-admin.php:69
+msgid "Shade name"
+msgstr "色番の名前"
+
+#: includes/class-saito-try-on-admin.php:69
+msgid "Remove"
+msgstr "削除"
+
+#: includes/class-saito-try-on-admin.php:78
+msgid "This product cannot be tried on"
+msgstr "この商品は試せません"
+
+#: includes/class-saito-try-on-admin.php:89
+msgid "Makeup type"
+msgstr "メイクの種類"
+
+#: includes/class-saito-try-on-admin.php:92
+msgid "Decides where the color goes on the face, and with which finish."
+msgstr "顔のどこに、どんな質感で色をのせるかを決めます。"
+
+#: includes/class-saito-try-on-admin.php:99
+msgid "Glittery or pearly"
+msgstr "ラメ・パール入り"
+
+#: includes/class-saito-try-on-admin.php:101
+msgid "Adds shimmer to eyeshadows and eyeliners."
+msgstr "アイシャドウとアイライナーに輝きを加えます。"
+
+#: includes/class-saito-try-on-admin.php:107
+msgid "Each variation is a shade. Set its color in the Variations tab, “Shade color” field. If the attribute value already has a color (Saito Swatches or other swatches), it is used automatically."
+msgstr "バリエーションごとに 1 つの色番になります。「バリエーション」タブの「色番の色」で色を設定してください。属性の値にすでに色（Saito Swatches などのスウォッチ）がある場合は、自動的に使われます。"
+
+#: includes/class-saito-try-on-admin.php:110
+msgid "Shades of the product: one for a lipstick, several for a palette. Tip: the eyedropper of the color picker can take the shade from the photo."
+msgstr "商品の色番です。口紅なら 1 色、パレットなら複数色を登録します。ヒント：カラーピッカーのスポイトで、写真から色を取れます。"
+
+#: includes/class-saito-try-on-admin.php:120
+msgid "Add a shade"
+msgstr "色番を追加"
+
+#. translators: %s: color of the attribute value.
+#: includes/class-saito-try-on-admin.php:178
+#, php-format
+msgid "%s, from the attribute"
+msgstr "%s（属性の色を使用）"
+
+#. translators: %s: color of the attribute value.
+#: includes/class-saito-try-on-admin.php:178
+msgid "None: this shade cannot be tried on"
+msgstr "なし：この色番は試せません"
+
+#: includes/class-saito-try-on-admin.php:182
+msgid "Shade color (Saito Try-On)"
+msgstr "色番の色（Saito Try-On）"
+
+#: includes/class-saito-try-on-admin.php:183
+msgid "Pick the color"
+msgstr "色を選択"
+
+#: includes/class-saito-try-on-admin.php:206
+msgid "Try-On"
+msgstr "メイクお試し"
+
+#: includes/class-saito-try-on-admin.php:237
+msgid "First steps"
+msgstr "はじめに"
+
+#: includes/class-saito-try-on-admin.php:239
+msgid "Open a product, Saito Try-On tab, and choose its makeup type."
+msgstr "商品を開き、「Saito Try-On」タブでメイクの種類を選びます。"
+
+#: includes/class-saito-try-on-admin.php:240
+msgid "Set the color of each shade: on each variation, or in the same tab for a simple product."
+msgstr "各色番の色を設定します。バリエーションごとに、シンプル商品の場合は同じタブで設定します。"
+
+#: includes/class-saito-try-on-admin.php:241
+msgid "Open the product page and press the try-on button. The camera needs a site in HTTPS."
+msgstr "商品ページを開き、お試しボタンを押します。カメラを使うには HTTPS のサイトが必要です。"
+
+#: includes/class-saito-try-on-admin.php:243
+msgid "See the products"
+msgstr "商品を見る"
+
+#: includes/class-saito-try-on-admin.php:247
+msgid "Button"
+msgstr "ボタン"
+
+#: includes/class-saito-try-on-admin.php:250
+msgid "Product pages"
+msgstr "商品ページ"
+
+#: includes/class-saito-try-on-admin.php:251
+msgid "Show the button under “Add to cart”"
+msgstr "「カートに追加」の下にボタンを表示する"
+
+#: includes/class-saito-try-on-admin.php:254
+msgid "Button text"
+msgstr "ボタンのテキスト"
+
+#: includes/class-saito-try-on-admin.php:255
+#: includes/class-saito-try-on-frontend.php:56
+msgid "Try it on"
+msgstr "試してみる"
+
+#: includes/class-saito-try-on-admin.php:256
+msgid "Leave empty to follow the language of the site."
+msgstr "空欄にすると、サイトの言語に合わせて表示されます。"
+
+#: includes/class-saito-try-on-admin.php:259
+msgid "Button color"
+msgstr "ボタンの色"
+
+#: includes/class-saito-try-on-admin.php:261
+msgid "Also used in the mirror. The text turns black or white to stay readable."
+msgstr "ミラー内でも使われます。文字は読みやすいように黒または白に切り替わります。"
+
+#: includes/class-saito-try-on-admin.php:264
+msgid "Shortcodes"
+msgstr "ショートコード"
+
+#: includes/class-saito-try-on-admin.php:265
+msgid "opens the whole range, from any page."
+msgstr "どのページからでも、全商品のミラーを開きます。"
+
+#: includes/class-saito-try-on-admin.php:266
+msgid "opens one product, with your own text."
+msgstr "指定した商品を、お好みのテキストのボタンで開きます。"
+
+#: includes/class-saito-try-on-admin.php:269
+msgid "Data"
+msgstr "データ"
+
+#: includes/class-saito-try-on-admin.php:270
+msgid "Keep settings and shades when deleting the plugin"
+msgstr "プラグインを削除しても設定と色番を残す"
+
+#: includes/class-saito-try-on-admin.php:286
+msgid "Settings"
+msgstr "設定"
+
+#: includes/class-saito-try-on-frontend.php:38
+#: includes/mirror-page.php:18
+msgid "Try-on mirror"
+msgstr "お試しミラー"
+
+#: includes/class-saito-try-on-mirror.php:49
+msgctxt "comfort filter"
+msgid "Natural"
+msgstr "ナチュラル"
+
+#: includes/class-saito-try-on-mirror.php:50
+msgctxt "comfort filter"
+msgid "Youthful"
+msgstr "ハリ感アップ"
+
+#: includes/class-saito-try-on-mirror.php:51
+msgctxt "comfort filter"
+msgid "Glow boost"
+msgstr "ツヤ感アップ"
+
+#: includes/class-saito-try-on-mirror.php:52
+msgctxt "comfort filter"
+msgid "Peach skin"
+msgstr "なめらか肌"
+
+#: includes/class-saito-try-on-mirror.php:53
+msgctxt "light"
+msgid "Natural"
+msgstr "自然光"
+
+#: includes/class-saito-try-on-mirror.php:54
+msgctxt "light"
+msgid "Soft"
+msgstr "やわらか"
+
+#: includes/class-saito-try-on-mirror.php:55
+msgctxt "light"
+msgid "Studio"
+msgstr "スタジオ"
+
+#: includes/class-saito-try-on-mirror.php:56
+msgctxt "light"
+msgid "Golden"
+msgstr "ゴールド"
+
+#: includes/class-saito-try-on-mirror.php:57
+msgctxt "light"
+msgid "Rosy"
+msgstr "ピンク"
+
+#: includes/class-saito-try-on-mirror.php:58
+msgid "Smooth skin"
+msgstr "肌のなめらかさ"
+
+#: includes/class-saito-try-on-mirror.php:59
+msgid "Rested features (fine lines, dark circles)"
+msgstr "疲れ感の軽減（小じわ・くま）"
+
+#: includes/class-saito-try-on-mirror.php:60
+msgid "Radiance"
+msgstr "明るさ"
+
+#: includes/class-saito-try-on-mirror.php:61
+#: includes/mirror-page.php:39
+msgid "Filter"
+msgstr "フィルター"
+
+#: includes/class-saito-try-on-mirror.php:62
+msgid "Filter on"
+msgstr "フィルター オン"
+
+#: includes/class-saito-try-on-mirror.php:63
+msgid "Filter off"
+msgstr "フィルター オフ"
+
+#: includes/class-saito-try-on-mirror.php:64
+msgid "Close filters"
+msgstr "フィルターを閉じる"
+
+#: includes/class-saito-try-on-mirror.php:65
+msgid "Light"
+msgstr "光"
+
+#: includes/class-saito-try-on-mirror.php:66
+msgid "The filter flatters the image, it is not the effect of the products. To choose a shade, prefer natural light."
+msgstr "フィルターは映りを整えるもので、製品の効果ではありません。色を選ぶときは自然光がおすすめです。"
+
+#: includes/class-saito-try-on-mirror.php:67
+msgid "Eyelid"
+msgstr "まぶた"
+
+#: includes/class-saito-try-on-mirror.php:68
+msgid "Eyelid crease"
+msgstr "アイホール"
+
+#: includes/class-saito-try-on-mirror.php:69
+msgid "Inner corner"
+msgstr "目頭"
+
+#: includes/class-saito-try-on-mirror.php:70
+msgid "Preparing the mirror…"
+msgstr "ミラーを準備しています…"
+
+#: includes/class-saito-try-on-mirror.php:71
+msgid "Turn off the camera"
+msgstr "カメラをオフにする"
+
+#: includes/class-saito-try-on-mirror.php:72
+msgctxt "short button: turn off the camera"
+msgid "Turn off"
+msgstr "オフ"
+
+#: includes/class-saito-try-on-mirror.php:73
+msgid "Change image"
+msgstr "画像を変更"
+
+#: includes/class-saito-try-on-mirror.php:74
+msgctxt "short button: change image"
+msgid "Change"
+msgstr "変更"
+
+#: includes/class-saito-try-on-mirror.php:75
+msgid "Camera access was denied. Allow it in the address bar, or use a photo."
+msgstr "カメラへのアクセスが拒否されました。アドレスバーで許可するか、写真をお使いください。"
+
+#: includes/class-saito-try-on-mirror.php:76
+msgid "No camera found. You can use a photo."
+msgstr "カメラが見つかりません。写真をお使いいただけます。"
+
+#: includes/class-saito-try-on-mirror.php:77
+msgid "The camera is already used by another app. Close it, then try again."
+msgstr "カメラは別のアプリで使用中です。そのアプリを閉じてから、もう一度お試しください。"
+
+#: includes/class-saito-try-on-mirror.php:78
+msgid "The camera only works over HTTPS. You can use a photo."
+msgstr "カメラは HTTPS のサイトでのみ使えます。写真をお使いいただけます。"
+
+#: includes/class-saito-try-on-mirror.php:79
+msgid "The mirror could not start in this browser. Try an up-to-date Chrome, Edge or Safari."
+msgstr "このブラウザーではミラーを起動できませんでした。最新の Chrome、Edge、Safari でお試しください。"
+
+#: includes/class-saito-try-on-mirror.php:80
+msgid "The mirror has stopped. Reload the page to try again."
+msgstr "ミラーが停止しました。ページを再読み込みしてください。"
+
+#: includes/class-saito-try-on-mirror.php:81
+msgid "Place your face in front of the camera"
+msgstr "カメラの正面に顔を合わせてください"
+
+#: includes/class-saito-try-on-mirror.php:82
+msgid "No face found in this photo. Try a well-lit photo taken from the front."
+msgstr "この写真から顔を検出できませんでした。明るい場所で正面から撮った写真をお試しください。"
+
+#: includes/class-saito-try-on-mirror.php:83
+msgid "This image could not be read. Try a JPG or PNG file."
+msgstr "この画像を読み込めませんでした。JPG または PNG ファイルをお試しください。"
+
+#: includes/class-saito-try-on-mirror.php:84
+msgid "This product"
+msgstr "この商品"
+
+#: includes/class-saito-try-on-mirror.php:85
+msgid "Lips"
+msgstr "リップ"
+
+#: includes/class-saito-try-on-mirror.php:86
+msgid "Eyes"
+msgstr "アイ"
+
+#: includes/class-saito-try-on-mirror.php:87
+msgctxt "makeup category"
+msgid "Face"
+msgstr "フェイス"
+
+#. translators: %s: shade name.
+#: includes/class-saito-try-on-mirror.php:89
+#, php-format
+msgid "%s (sold out)"
+msgstr "%s（売り切れ）"
+
+#: includes/class-saito-try-on-mirror.php:90
+msgid "sold out"
+msgstr "売り切れ"
+
+#. translators: %s: product name.
+#: includes/class-saito-try-on-mirror.php:92
+#, php-format
+msgid "Enlarge the photo: %s"
+msgstr "写真を拡大：%s"
+
+#: includes/class-saito-try-on-mirror.php:93
+msgid "Tap a shade"
+msgstr "色をタップしてください"
+
+#: includes/class-saito-try-on-mirror.php:94
+msgid "Eyeshadow intensity"
+msgstr "アイシャドウの濃さ"
+
+#: includes/class-saito-try-on-mirror.php:95
+msgid "Face makeup intensity"
+msgstr "フェイスメイクの濃さ"
+
+#: includes/class-saito-try-on-mirror.php:96
+msgid "Loading products…"
+msgstr "商品を読み込んでいます…"
+
+#: includes/class-saito-try-on-mirror.php:97
+msgid "The products could not be loaded. Check your connection, then reopen the mirror."
+msgstr "商品を読み込めませんでした。接続を確認してから、ミラーを開き直してください。"
+
+#: includes/class-saito-try-on-mirror.php:98
+msgid "No product to try on yet."
+msgstr "試せる商品はまだありません。"
+
+#: includes/class-saito-try-on-mirror.php:99
+msgid "On your face"
+msgstr "使用中のメイク"
+
+#: includes/class-saito-try-on-mirror.php:100
+msgid "Remove all"
+msgstr "すべて外す"
+
+#: includes/class-saito-try-on-mirror.php:101
+msgid "choose on the product page"
+msgstr "商品ページで選択"
+
+#. translators: %s: product name.
+#: includes/class-saito-try-on-mirror.php:103
+#, php-format
+msgid "Remove %s"
+msgstr "%s を外す"
+
+#: includes/class-saito-try-on-mirror.php:104
+msgid "Adding…"
+msgstr "追加しています…"
+
+#: includes/class-saito-try-on-mirror.php:105
+msgid "Add to cart"
+msgstr "カートに追加"
+
+#. translators: %d: number of products, always more than one.
+#: includes/class-saito-try-on-mirror.php:107
+#, php-format
+msgid "Add %d products to cart"
+msgstr "%d 点をカートに追加"
+
+#: includes/class-saito-try-on-mirror.php:108
+msgid "Adding to cart did not work. Try again from the product page."
+msgstr "カートに追加できませんでした。商品ページからもう一度お試しください。"
+
+#. translators: 1: number of products added, 2: number of products requested.
+#: includes/class-saito-try-on-mirror.php:110
+#, php-format
+msgid "Added to cart: %1$d of %2$d products."
+msgstr "%2$d 点中 %1$d 点をカートに追加しました。"
+
+#: includes/class-saito-try-on-mirror.php:111
+msgid "Product added to cart."
+msgstr "商品をカートに追加しました。"
+
+#: includes/class-saito-try-on-mirror.php:112
+msgid "Products added to cart."
+msgstr "商品をカートに追加しました。"
+
+#: includes/class-saito-try-on-mirror.php:113
+msgctxt "file name of the saved photo"
+msgid "try-on"
+msgstr "try-on"
+
+#: includes/class-saito-try-on-products.php:30
+msgid "Matte lipstick"
+msgstr "マットリップ"
+
+#: includes/class-saito-try-on-products.php:31
+msgid "Satin lipstick"
+msgstr "サテンリップ"
+
+#: includes/class-saito-try-on-products.php:32
+msgid "Lip gloss"
+msgstr "リップグロス"
+
+#: includes/class-saito-try-on-products.php:33
+msgid "Tinted lip oil"
+msgstr "ティントリップオイル"
+
+#: includes/class-saito-try-on-products.php:34
+msgid "Tinted lip balm"
+msgstr "色付きリップバーム"
+
+#: includes/class-saito-try-on-products.php:35
+msgid "Lip liner"
+msgstr "リップライナー"
+
+#: includes/class-saito-try-on-products.php:36
+msgid "Eyeshadow"
+msgstr "アイシャドウ"
+
+#: includes/class-saito-try-on-products.php:37
+msgid "Eyeliner or eye pencil"
+msgstr "アイライナー・アイペンシル"
+
+#: includes/class-saito-try-on-products.php:38
+msgid "Blush"
+msgstr "チーク"
+
+#: includes/class-saito-try-on-products.php:39
+msgid "Bronzer"
+msgstr "ブロンザー"
+
+#: includes/class-saito-try-on-products.php:40
+msgid "Highlighter"
+msgstr "ハイライト"
+
+#: includes/mirror-page.php:23
+msgid "Mirror"
+msgstr "ミラー"
+
+#: includes/mirror-page.php:29
+msgid "Try the shades on yourself"
+msgstr "自分の顔で色を試そう"
+
+#: includes/mirror-page.php:30
+msgid "The colors follow your face live."
+msgstr "顔の動きに合わせて、色がリアルタイムに重なります。"
+
+#: includes/mirror-page.php:31
+msgid "Turn on the camera"
+msgstr "カメラをオンにする"
+
+#: includes/mirror-page.php:31
+msgid "Use a photo"
+msgstr "写真を使う"
+
+#: includes/mirror-page.php:32
+msgid "Start with a soft filter: smooth skin and flattering light"
+msgstr "ソフトフィルターで始める（なめらかな肌とやさしい光）"
+
+#: includes/mirror-page.php:33
+msgid "Everything happens in your browser. No image is sent or saved."
+msgstr "処理はすべてブラウザー内で行われます。画像が送信・保存されることはありません。"
+
+#: includes/mirror-page.php:36
+msgid "Leave the try-on"
+msgstr "お試しを終了"
+
+#: includes/mirror-page.php:36
+msgctxt "button: close the mirror"
+msgid "Leave"
+msgstr "終了"
+
+#: includes/mirror-page.php:40
+msgid "Hold to see yourself without makeup"
+msgstr "長押しするとメイクなしの顔を表示"
+
+#: includes/mirror-page.php:40
+msgctxt "button: face without makeup"
+msgid "Before"
+msgstr "メイク前"
+
+#: includes/mirror-page.php:41
+msgid "Take a photo"
+msgstr "写真を撮る"
+
+#: includes/mirror-page.php:41
+msgctxt "short button: take a photo"
+msgid "Photo"
+msgstr "撮影"
+
+#: includes/mirror-page.php:46
+msgid "Products"
+msgstr "商品"
+
+#: includes/mirror-page.php:48
+msgid "Product photo"
+msgstr "商品写真"
+
+#: includes/mirror-page.php:48
+msgid "Close"
+msgstr "閉じる"
+
+#: includes/mirror-page.php:49
+msgid "Comfort filter"
+msgstr "補正フィルター"
+
+#: includes/saito-hub/hub.php:68
+msgid "Bouton flottant : consentement cookies (Google Consent Mode V2), panier flottant, accessibilité et stories produit."
+msgstr "フローティングボタン：Cookie 同意（Google Consent Mode V2）、追従カート、アクセシビリティ、商品ストーリー。"
+
+#: includes/saito-hub/hub.php:76
+msgid "Questions/réponses sur les articles, pages, produits et catégories de produits, avec schéma FAQPage."
+msgstr "投稿、固定ページ、商品、商品カテゴリーに Q&A を表示。FAQPage スキーマ対応。"
+
+#: includes/saito-hub/hub.php:84
+msgid "Calendrier de l'Avent (ou tout calendrier à cases) relié aux produits et codes promo WooCommerce."
+msgstr "WooCommerce の商品やクーポンと連動するアドベントカレンダー（日めくり型カレンダー全般）。"
+
+#: includes/saito-hub/hub.php:92
+msgid "Carte des points de vente avec recherche, fiches magasin indexables, import CSV et synchronisation Google Sheets."
+msgstr "検索付き店舗マップ、検索エンジン対応の店舗ページ、CSV インポート、Google スプレッドシート同期。"
+
+#: includes/saito-hub/hub.php:100
+msgid "Swatches image, couleur ou icône pour les variations WooCommerce, prix à l'unité et badge de rupture de stock."
+msgstr "WooCommerce バリエーション用の画像・色・アイコンスウォッチ、単位価格、在庫切れバッジ。"
+
+#: includes/saito-hub/hub.php:108
+msgid "Mini-panier WooCommerce : barre de livraison gratuite, produits recommandés et boutons personnalisés."
+msgstr "WooCommerce ミニカート：送料無料バー、おすすめ商品、カスタムボタン。"
+
+#: includes/saito-hub/hub.php:116
+msgid "Mentions « généré ou modifié par IA » sur les articles, pages, produits et images."
+msgstr "投稿、固定ページ、商品、画像に「AI による生成・加工」の表示を追加。"
+
+#: includes/saito-hub/hub.php:142
+msgid "Tableau de bord"
+msgstr "ダッシュボード"
+
+#: includes/saito-hub/hub.php:150
+#: includes/saito-hub/hub.php:358
+#: includes/saito-hub/hub.php:364
+msgid "Documentation"
+msgstr "ドキュメント"
+
+#: includes/saito-hub/hub.php:231
+msgid "Les plugins Saito installés sur ce site, et ceux qui peuvent l'être."
+msgstr "このサイトにインストール済みの Saito プラグインと、追加できるプラグインです。"
+
+#. translators: %s: numéro de version.
+#: includes/saito-hub/hub.php:241
+#, php-format
+msgid "Actif — version %s"
+msgstr "有効（バージョン %s）"
+
+#: includes/saito-hub/hub.php:243
+msgid "Non installé ou inactif"
+msgstr "未インストールまたは無効"
+
+#: includes/saito-hub/hub.php:250
+msgid "Réglages"
+msgstr "設定"
+
+#: includes/saito-hub/hub.php:252
+msgid "Voir sur WordPress.org"
+msgstr "WordPress.org で見る"
+
+#: includes/saito-hub/hub.php:303
+msgid "Saito : le CSS additionnel de l'ancienne page Saito > Outils a été déplacé dans le CSS additionnel de WordPress (Apparence > Personnaliser > CSS additionnel, ou Éditeur > Styles)."
+msgstr "Saito：旧「Saito > ツール」ページの追加 CSS は、WordPress の追加 CSS（外観 > カスタマイズ > 追加 CSS、またはエディター > スタイル）に移動しました。"
+
+#: includes/saito-hub/hub.php:313
+msgid "Saito : le JavaScript additionnel n'est plus ajouté à votre site."
+msgstr "Saito：追加 JavaScript はサイトに出力されなくなりました。"
+
+#: includes/saito-hub/hub.php:313
+msgid "La page Saito > Outils a été retirée : les règles de WordPress.org n'autorisent plus les plugins à enregistrer du code libre. Recopiez ce code là où vous gérez vos scripts (thème enfant, Google Tag Manager, extension dédiée), puis supprimez-le d'ici."
+msgstr "「Saito > ツール」ページは廃止されました。WordPress.org のガイドラインにより、プラグインに任意のコードを保存できなくなったためです。このコードを、スクリプトを管理している場所（子テーマ、Google タグマネージャー、専用プラグイン）にコピーしてから、ここで削除してください。"
+
+#: includes/saito-hub/hub.php:314
+msgid "Ancien JavaScript additionnel"
+msgstr "以前の追加 JavaScript"
+
+#: includes/saito-hub/hub.php:315
+msgid "Je l'ai recopié : le supprimer"
+msgstr "コピーしました。削除する"
+
+#: includes/saito-hub/hub.php:327
+msgid "Action non autorisée."
+msgstr "この操作は許可されていません。"
+
+#: includes/saito-hub/hub.php:362
+msgid "Plugin"
+msgstr "プラグイン"
+
+#: includes/saito-hub/hub.php:363
+msgid "Code source"
+msgstr "ソースコード"
+
+#: includes/saito-hub/hub.php:365
+msgid "Notion"
+msgstr "Notion"
+
+#: includes/saito-hub/hub.php:366
+msgid "WordPress.org"
+msgstr "WordPress.org"
+
+#: includes/saito-hub/hub.php:372
+msgid "Actif sur ce site"
+msgstr "このサイトで有効"
+
+#: includes/saito-hub/hub.php:372
+msgid "Non installé"
+msgstr "未インストール"
+
+#: includes/saito-hub/hub.php:374
+msgid "Site de documentation"
+msgstr "ドキュメントサイト"
+
+#: includes/saito-hub/hub.php:376
+msgid "Page du plugin"
+msgstr "プラグインページ"
+
+#: saito-try-on.php:42
+msgid "Makeup try-on for WooCommerce, live with the camera or on a photo."
+msgstr "WooCommerce 用のメイク試着。カメラのライブ映像または写真で試せます。"
+
+#: saito-try-on.php:120
+msgid "Saito Try-On requires WooCommerce to be installed and active."
+msgstr "Saito Try-On を使うには、WooCommerce をインストールして有効化してください。"

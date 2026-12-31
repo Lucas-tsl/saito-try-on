@@ -1,0 +1,133 @@
+# Copyright (C) 2026 Troteseil Lucas
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Saito Try-On 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/saito-try-on\n"
+"Last-Translator: Saito\n"
+"Language-Team: Saito\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-31T10:44:31+00:00\n"
+"PO-Revision-Date: 2026-12-31 10:40+0000\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: saito-try-on\n"
+
+#: includes/saito-hub/hub.php:68
+msgid "Bouton flottant : consentement cookies (Google Consent Mode V2), panier flottant, accessibilité et stories produit."
+msgstr "Floating button: cookie consent (Google Consent Mode V2), sticky cart, accessibility and product stories."
+
+#: includes/saito-hub/hub.php:76
+msgid "Questions/réponses sur les articles, pages, produits et catégories de produits, avec schéma FAQPage."
+msgstr "Questions and answers on posts, pages, products and product categories, with FAQPage schema."
+
+#: includes/saito-hub/hub.php:84
+msgid "Calendrier de l'Avent (ou tout calendrier à cases) relié aux produits et codes promo WooCommerce."
+msgstr "Advent calendar (or any calendar with doors) linked to WooCommerce products and coupons."
+
+#: includes/saito-hub/hub.php:92
+msgid "Carte des points de vente avec recherche, fiches magasin indexables, import CSV et synchronisation Google Sheets."
+msgstr "Store map with search, indexable store pages, CSV import and Google Sheets sync."
+
+#: includes/saito-hub/hub.php:100
+msgid "Swatches image, couleur ou icône pour les variations WooCommerce, prix à l'unité et badge de rupture de stock."
+msgstr "Image, color or icon swatches for WooCommerce variations, unit price and out-of-stock badge."
+
+#: includes/saito-hub/hub.php:108
+msgid "Mini-panier WooCommerce : barre de livraison gratuite, produits recommandés et boutons personnalisés."
+msgstr "WooCommerce mini cart: free shipping bar, recommended products and custom buttons."
+
+#: includes/saito-hub/hub.php:116
+msgid "Mentions « généré ou modifié par IA » sur les articles, pages, produits et images."
+msgstr "“Generated or modified by AI” notices on posts, pages, products and images."
+
+#: includes/saito-hub/hub.php:142
+msgid "Tableau de bord"
+msgstr "Dashboard"
+
+#: includes/saito-hub/hub.php:150
+#: includes/saito-hub/hub.php:358
+#: includes/saito-hub/hub.php:364
+msgid "Documentation"
+msgstr "Documentation"
+
+#: includes/saito-hub/hub.php:231
+msgid "Les plugins Saito installés sur ce site, et ceux qui peuvent l'être."
+msgstr "The Saito plugins installed on this site, and those that can be."
+
+#. translators: %s: numéro de version.
+#: includes/saito-hub/hub.php:241
+#, php-format
+msgid "Actif — version %s"
+msgstr "Active, version %s"
+
+#: includes/saito-hub/hub.php:243
+msgid "Non installé ou inactif"
+msgstr "Not installed or inactive"
+
+#: includes/saito-hub/hub.php:250
+msgid "Réglages"
+msgstr "Settings"
+
+#: includes/saito-hub/hub.php:252
+msgid "Voir sur WordPress.org"
+msgstr "View on WordPress.org"
+
+#: includes/saito-hub/hub.php:303
+msgid "Saito : le CSS additionnel de l'ancienne page Saito > Outils a été déplacé dans le CSS additionnel de WordPress (Apparence > Personnaliser > CSS additionnel, ou Éditeur > Styles)."
+msgstr "Saito: the additional CSS of the former Saito > Tools page was moved to the additional CSS of WordPress (Appearance > Customize > Additional CSS, or Editor > Styles)."
+
+#: includes/saito-hub/hub.php:313
+msgid "Saito : le JavaScript additionnel n'est plus ajouté à votre site."
+msgstr "Saito: the additional JavaScript is no longer added to your site."
+
+#: includes/saito-hub/hub.php:313
+msgid "La page Saito > Outils a été retirée : les règles de WordPress.org n'autorisent plus les plugins à enregistrer du code libre. Recopiez ce code là où vous gérez vos scripts (thème enfant, Google Tag Manager, extension dédiée), puis supprimez-le d'ici."
+msgstr "The Saito > Tools page was removed: the WordPress.org guidelines no longer allow plugins to store arbitrary code. Copy this code to where you manage your scripts (child theme, Google Tag Manager, dedicated plugin), then delete it from here."
+
+#: includes/saito-hub/hub.php:314
+msgid "Ancien JavaScript additionnel"
+msgstr "Former additional JavaScript"
+
+#: includes/saito-hub/hub.php:315
+msgid "Je l'ai recopié : le supprimer"
+msgstr "I copied it: delete it"
+
+#: includes/saito-hub/hub.php:327
+msgid "Action non autorisée."
+msgstr "You are not allowed to do this."
+
+#: includes/saito-hub/hub.php:362
+msgid "Plugin"
+msgstr "Plugin"
+
+#: includes/saito-hub/hub.php:363
+msgid "Code source"
+msgstr "Source code"
+
+#: includes/saito-hub/hub.php:365
+msgid "Notion"
+msgstr "Notion"
+
+#: includes/saito-hub/hub.php:366
+msgid "WordPress.org"
+msgstr "WordPress.org"
+
+#: includes/saito-hub/hub.php:372
+msgid "Actif sur ce site"
+msgstr "Active on this site"
+
+#: includes/saito-hub/hub.php:372
+msgid "Non installé"
+msgstr "Not installed"
+
+#: includes/saito-hub/hub.php:374
+msgid "Site de documentation"
+msgstr "Documentation site"
+
+#: includes/saito-hub/hub.php:376
+msgid "Page du plugin"
+msgstr "Plugin page"
