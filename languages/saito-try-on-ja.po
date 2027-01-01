@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Saito Try-On 1.0.0\n"
+"Project-Id-Version: Saito Try-On 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/saito-try-on\n"
 "Last-Translator: Saito\n"
 "Language-Team: Saito\n"
@@ -581,6 +581,10 @@ msgstr "WooCommerce ミニカート：送料無料バー、おすすめ商品、
 #: includes/saito-hub/hub.php:116
 msgid "Mentions « généré ou modifié par IA » sur les articles, pages, produits et images."
 msgstr "投稿、固定ページ、商品、画像に「AI による生成・加工」の表示を追加。"
+
+#: includes/saito-hub/hub.php:124
+msgid "Essayage du maquillage sur son propre visage, à la caméra ou sur une photo, puis ajout au panier WooCommerce."
+msgstr "カメラまたは写真で自分の顔にメイクを試し、WooCommerce のカートに追加。"
 
 #: includes/saito-hub/hub.php:142
 msgid "Tableau de bord"

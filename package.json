@@ -1,6 +1,6 @@
 {
   "name": "saito-try-on",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Essayage du maquillage à la caméra ou sur une photo pour WooCommerce, dans le navigateur.",
   "scripts": {
