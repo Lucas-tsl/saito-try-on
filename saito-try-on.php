@@ -3,7 +3,7 @@
  * Plugin Name:          Saito Try-On
  * Plugin URI:           https://wordpress.org/plugins/saito-try-on/
  * Description:          Let shoppers try makeup shades on their own face, live with the camera or on a photo, then add them to the WooCommerce cart. Images never leave their device.
- * Version:              1.0.0
+ * Version:              1.0.1
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SAITO_TRY_ON_VERSION', '1.0.0' );
+define( 'SAITO_TRY_ON_VERSION', '1.0.1' );
 define( 'SAITO_TRY_ON_FILE', __FILE__ );
 define( 'SAITO_TRY_ON_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SAITO_TRY_ON_URL', plugin_dir_url( __FILE__ ) );

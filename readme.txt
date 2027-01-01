@@ -4,7 +4,7 @@ Tags: woocommerce, virtual try-on, makeup, beauty, camera
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -92,6 +92,10 @@ The settings are in the `saito_try_on_settings` option, the type and shades in t
 4. The settings, in the Saito menu.
 
 == Changelog ==
+
+= 1.0.1 =
+* New Saito look: new logo, new menu icon, and green accents in the Saito dashboard.
+* The Saito dashboard lists Saito Try-On.
 
 = 1.0.0 =
 * First public release.

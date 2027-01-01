@@ -1,3 +1,5 @@
+![Saito Try-On](.wordpress-org/assets/banner-1544x500.png)
+
 # Saito Try-On
 
 Plugin WordPress / WooCommerce de la famille Saito : essayage du maquillage sur son propre visage, à la caméra ou sur une photo, puis ajout au panier. Tout le calcul se fait dans le navigateur, aucune image n'est envoyée.
